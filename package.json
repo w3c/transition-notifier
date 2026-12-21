@@ -24,7 +24,7 @@
     "debug": "4.*.*",
     "express": "4.*.*",
     "handlebars": "4.*.*",
-    "jsdom": "25.*.*",
+    "jsdom": "31.*.*",
     "nodemailer": "^10.1.1"
   }
 }
